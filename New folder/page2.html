@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Cheers</title>
+
+<style>
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #0C2045;
+  font-family: Garamond,serif;
+  color: white;
+  text-align: center;
+}
+
+.title {
+  margin-top: 20px;
+  color: white;
+}
+
+.letter-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+  height: 80vh;
+}
+
+.big-letter {
+  max-width: 400px;
+  width: 60%;
+}
+
+.play-button {
+  width: 200px; 
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.play-button:hover {
+  transform: scale(1.2);
+}
+
+.back-button {
+  display: inline-block;
+  margin-top: 20px;
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+}
+
+.back-button:hover {
+  color: gold;
+}
+</style>
+</head>
+
+<body>
+
+<h1 class="title">Cheers!</h1>
+
+<div class="letter-container">
+  <img src="letter.png" class="big-letter" alt="Letter">
+  
+  <!-- Small clickable play button next to the letter -->
+  <a href="https://youtu.be/R27qUvR9F_w?si=wSa5pyz7e1ikXU-C">
+    <img src="play.jpeg" class="play-button" alt="Play Video">
+  </a>
+</div>
+
+<!-- Back button -->
+<a href="#" class="back-button">← Back</a>
+
+</body>
+</html>
